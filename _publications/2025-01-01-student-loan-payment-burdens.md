@@ -1,5 +1,5 @@
 ---
-title: "The Effect of Student Loan Payment Burdens on Borrower Outcomes"
+title: "The Effect of Student Loan Payment Burdens and Nonfinancial Frictions on Borrower Outcomes"
 collection: publications
 category: manuscripts
 permalink: /publication/2025-student-loan-payment-burdens
