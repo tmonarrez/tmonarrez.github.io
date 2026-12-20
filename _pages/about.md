@@ -9,4 +9,4 @@ redirect_from:
 
 I am a [Senior Research Fellow](https://www.philadelphiafed.org/our-people/tomas-e-monarrez) at the Federal Reserve Bank of Philadelphia. I received my PhD in Economics from the University of California, Berkeley.
 
-My research focuses on the economics of education, public finance, and consumer finance. I study how government policies — from school attendance boundaries to federal student lending — shape access to opportunity and contribute to economic inequality.
+I am an applied microeconomist with wide-ranging interests, centered on consumer finance, public finance, and the economics of education. I study how government policies — from federal student lending to local government boundaries — shape household balance sheets, access to opportunity, and economic inequality.
